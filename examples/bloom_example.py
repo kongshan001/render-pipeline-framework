@@ -18,12 +18,9 @@ from render_pipeline import (
     RenderContext,
     RenderCamera,
     BasePass,
-    CommandBuffer,
     Priority,
     # Volume
     VolumeComponent,
-    VolumeParameter,
-    VolumeBounds,
     BlendMode,
     # Feature
     RenderFeature,
@@ -35,6 +32,10 @@ from render_pipeline import (
     TextureHandle,
     ResourceUsage,
 )
+
+# Import additional types not in main __init__.py
+from render_pipeline.core.base import CommandBuffer
+from render_pipeline.volume.base import VolumeParameter, VolumeBounds
 
 
 # ============================================================================

@@ -12,9 +12,9 @@ from render_pipeline import (
     Pipeline,
     RenderContext,
     RenderCamera,
-    CommandBuffer,
 )
-from render_pipeline.volume import VolumeBounds
+from render_pipeline.core.base import CommandBuffer
+from render_pipeline.volume.base import VolumeBounds
 from render_pipeline.graph import TextureHandle, BufferHandle
 
 
